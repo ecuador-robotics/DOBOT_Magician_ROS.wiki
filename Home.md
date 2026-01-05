@@ -67,6 +67,10 @@ To visualize the robot model in RViz only:
 ros2 launch my_robot_description display.launch.xml
 ```
 
+<img width="1423" height="1021" alt="image" src="https://github.com/user-attachments/assets/e8a07f86-4c70-4d50-a1c8-5154105c0aef" />
+<img width="1423" height="1021" alt="image" src="https://github.com/user-attachments/assets/863ec045-79a2-4604-b328-f4f8db98e28a" />
+
+
 #### 5.2 Run the Simulation in Gazebo
 
 To launch the robot simulation in Gazebo:
@@ -74,6 +78,7 @@ To launch the robot simulation in Gazebo:
 ```bash
 ros2 launch my_robot_description gazebo.launch.py
 ```
+<img width="1503" height="1064" alt="image" src="https://github.com/user-attachments/assets/fde35d01-cec7-4ce3-8bbd-837fcf15d7ba" />
 
 ---
 
@@ -103,6 +108,9 @@ ros2 launch my_robot_moveit moveit_launch.py
 ```
 
 Once all three terminals are running, you can plan and execute robot motions using MoveIt inside Gazebo.
+
+<img width="1204" height="852" alt="image" src="https://github.com/user-attachments/assets/20d21d6c-2cec-41f5-a0c9-6302cd77c0a0" />
+<img width="1792" height="852" alt="image" src="https://github.com/user-attachments/assets/69ed8096-812e-4653-a436-37672f0c236c" />
 
 ---
 
