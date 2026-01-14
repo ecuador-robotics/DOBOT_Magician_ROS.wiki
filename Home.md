@@ -113,13 +113,45 @@ Once all three terminals are running, you can plan and execute robot motions usi
 
 
 
+### 7. Control the Robot Using Task Server (Python MoveIt API)
+To control the robot using the task server with the Python MoveIt API, open **five terminals** and execute the commands in the following order:
+
+#### Terminal 1 – Launch Gazebo
+```bash
+source install/setup.bash
+ros2 launch my_robot_description gazebo.launch.py
+```
+
+#### Terminal 2 – Launch Controllers
+```bash
+source install/setup.bash
+ros2 launch my_robot_controller controller.launch.py
+```
+
+#### Terminal 3 – Launch MoveIt
+```bash
+source install/setup.bash
+ros2 launch my_robot_moveit moveit_launch.py
+```
+
+#### Terminal 4 – Launch Task Server
+```bash
+source install/setup.bash
+ros2 launch my_robot_commander task_server.launch.py
+```
+
+#### Terminal 5 – Run Task Client
+```bash
+source install/setup.bash
+ros2 run my_robot_commander task_client
+```
+
+Once all five terminals are running, the task client will communicate with the task server to execute predefined robot tasks using the MoveIt Python API.
+
 ---
-
 ## Notes
-
 - Always source the workspace before running any ROS 2 command:
-  ```bash
+```bash
   source install/setup.bash
-  ```
-
+```
 - Make sure all dependencies are correctly installed and close any running Gazebo instances before starting a new simulation.
