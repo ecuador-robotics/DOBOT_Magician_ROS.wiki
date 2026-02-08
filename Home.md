@@ -23,6 +23,8 @@ sudo apt install ros-jazzy-moveit -y
 sudo apt install ros-jazzy-ros2-control ros-jazzy-ros2-controllers -y
 sudo apt install ros-jazzy-joint-state-broadcaster -y
 sudo apt install ros-jazzy-joint-trajectory-controller -y
+sudo apt install ros-jazzy-ros-gz-image -y
+sudo apt install ros-jazzy-image-view -y
 ```
 
 ---
